@@ -1,10 +1,18 @@
-const BASE_URL = 'https://portfolio-blog-starter.vercel.app'
+import type { MetadataRoute } from 'next'
+import { localePath, locales, siteUrl } from '../lib/site'
 
-export default async function sitemap() {
-  return [
-    {
-      url: BASE_URL,
-      lastModified: new Date().toISOString().split('T')[0],
-    },
-  ]
+const absolute = (path: string) => new URL(path, siteUrl).toString()
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  const languages = {
+    da: absolute(localePath.da),
+    en: absolute(localePath.en),
+    'x-default': absolute(localePath.da),
+  }
+
+  return locales.map((locale) => ({
+    url: absolute(localePath[locale]),
+    lastModified: new Date(),
+    alternates: { languages },
+  }))
 }
