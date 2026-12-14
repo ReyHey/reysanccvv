@@ -100,14 +100,3 @@ table {
 .title {
   text-wrap: balance;
 }
-
-/* Ensure Vanta background never captures pointer events and stays below content */
-.vanta-net-bg,
-.vanta-net-bg * {
-  pointer-events: none !important;
-}
-.vanta-net-bg canvas {
-  position: absolute !important;
-  inset: 0;
-  z-index: 0 !important;
-}
