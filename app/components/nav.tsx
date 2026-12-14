@@ -10,6 +10,7 @@ export function Navbar({ locale, dict }: { locale: Locale; dict: Dictionary }) {
     { href: person.github, name: 'GitHub', newTab: true },
     { href: person.linkedin, name: 'LinkedIn', newTab: true },
     { href: cvPath, name: dict.nav.cv, newTab: true },
+    { href: `mailto:${person.email}`, name: dict.nav.contact, newTab: false },
     {
       href: 'https://www.youtube.com/watch?v=xvFZjo5PgG0&list=RDxvFZjo5PgG0&start_radio=1&1',
       name: dict.nav.factOfTheDay,

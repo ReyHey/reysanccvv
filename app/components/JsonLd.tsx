@@ -2,7 +2,7 @@ import { getDictionary } from '../../lib/dictionaries'
 import { type Locale, localePath, person, siteUrl } from '../../lib/site'
 
 export function JsonLd({ locale }: { locale: Locale }) {
-  const { meta } = getDictionary(locale)
+  const { meta, skills } = getDictionary(locale)
   const pageUrl = new URL(localePath[locale], siteUrl).toString()
 
   const data = {
@@ -14,6 +14,8 @@ export function JsonLd({ locale }: { locale: Locale }) {
         name: person.name,
         jobTitle: meta.jobTitle,
         url: siteUrl,
+        email: person.email,
+        knowsAbout: skills.groups.slice(0, 3).flatMap((group) => group.items),
         sameAs: [person.github, person.linkedin],
       },
       {

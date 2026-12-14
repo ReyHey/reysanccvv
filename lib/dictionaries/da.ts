@@ -4,43 +4,72 @@ export const da: Dictionary = {
   meta: {
     title: 'Rey – Softwareudvikler',
     description:
-      'Rey er en softwareudvikler fra Danmark. Se projekter, erhvervserfaring og uddannelse – med erfaring i bl.a. C#  Next.js, TypeScript, Python,og Lua.',
+      'Rey er softwareudvikler og digitaliseringskonsulent i Region Nordjylland. Bygger interne værktøjer og automatisering i C#/.NET – se projekter, kompetencer, erfaring og uddannelse.',
     jobTitle: 'Softwareudvikler',
     ogImageAlt: 'Rey – Softwareudvikler',
   },
   nav: {
     home: 'Hjem',
     cv: 'CV',
+    contact: 'Kontakt',
     factOfTheDay: 'Dagens fakta!',
     languageToggleLabel: 'Vælg sprog',
     languageNames: { da: 'Dansk', en: 'English' },
   },
   home: {
     aboutHeading: 'Lidt om mig',
-    bio: 'Hej! Mit navn er Rey og jeg er en softwareudvikler med en passion for at skabe innovative løsninger. Jeg har erfaring inden for webudvikling, mobilapps og cloud computing. Udover mit arbejde elsker jeg at rejse, læse bøger og udforske nye teknologier.',
+    bio: 'Digitaliseringskonsulent i Region Nordjylland. Jeg bygger interne værktøjer og automatisering i C#/.NET, ASP.NET Core og SQL Server – løsninger, der fjerner manuelle trin fra administrative arbejdsgange og binder systemer sammen via API-integrationer. Jeg har en bachelor i softwareudvikling og er uddannet datamatiker fra UCN, med et udvekslingssemester på Cal State Fullerton. Ved siden af arbejder jeg med webudvikling i Next.js/TypeScript og addon-udvikling i Lua.',
+  },
+  skills: {
+    heading: 'Kompetencer',
+    groups: [
+      { label: 'Sprog', items: ['C#', 'TypeScript', 'Python', 'Lua', 'SQL'] },
+      {
+        label: 'Frameworks',
+        items: ['.NET', 'ASP.NET Core', 'Next.js', 'React'],
+      },
+      {
+        label: 'Data & værktøjer',
+        items: ['SQL Server', 'Docker', 'Git', 'CI/CD'],
+      },
+      {
+        label: 'Arbejdsform',
+        items: ['Agil / Scrum', 'Code review', 'Pair programming', 'TDD'],
+      },
+    ],
   },
   projects: {
     heading: 'Projekter',
+    roleLabel: 'Min rolle',
     items: {
       portfolio: {
         title: 'Portfolio Hjemmeside',
         description:
-          'Personlig portfolio bygget med Next.js, TypeScript og Tailwind CSS.',
+          'Personlig, tosproget portfolio bygget med Next.js, TypeScript og Tailwind CSS.',
+        highlight:
+          'Dansk og engelsk version med hver sin URL, hreflang og egne metadata, så begge sprog kan indekseres af søgemaskiner.',
       },
       milos: {
         title: "Milo's Whisker Wonders",
         description:
-          'Samarbejdsprojekt vi lavede som vores projekt til Software Engineering-klassen på Cal State Fullerton.',
+          'Spil udviklet i Unity som teamprojekt i Software Engineering-faget på Cal State Fullerton. Kan spilles på itch.io.',
+        role: 'Gameplay-programmør – spillets mekanikker i C#.',
+        highlight:
+          'Leveret som et spilbart, udgivet spil inden for et semester i et team.',
       },
       mandelbrot: {
         title: 'Mandelbrot Visualizer',
         description:
-          'En Mandelbrot-visualizer bygget med Python til mit seneste hackathon i Aalborg (Hackathon #32).',
+          'Interaktiv Mandelbrot-explorer bygget i Python til Hackathon #32 i Aalborg: zoom med musehjulet, pan, skift palet og gem PNG.',
+        highlight:
+          'Udfordring: flydende zoom i realtid. Løst med en Numba-kompileret, flerkernet kerne (NumPy som fallback), adaptivt antal iterationer og en preview i halv opløsning, mens man zoomer.',
       },
       wowNames: {
-        title: 'World of Warcraft NPC navnegenerator',
+        title: 'World of Warcraft NPC-navnedatabase',
         description:
-          'Dette lille projekt var et script til at generere tilfældige NPC-navne til World of Warcraft ved hjælp af store SQL dumps fra spillet.',
+          'Kommandolinjeværktøj i C#, der oversætter en liste af engelske NPC-navne til 9 sprog ud fra store SQL-dumps fra to versioner af spillet og genererer en færdig Lua-tabel.',
+        highlight:
+          'Alle 2.486 navne i listen blev matchet. Normalisering og fuzzy matching fanger stavevarianter, og når et navn findes under flere ID\'er, vælges det med flest oversættelser, og tilfældet logges i en CSV til gennemgang.',
       },
     },
   },

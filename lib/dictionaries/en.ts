@@ -4,43 +4,72 @@ export const en: Dictionary = {
   meta: {
     title: 'Rey – Software Developer',
     description:
-      'Rey is a software developer from Denmark. See projects, work experience and education – with experience in Next.js, TypeScript, Python, C# and Lua, among others.',
+      'Rey is a software developer and digitalisation consultant at Region Nordjylland, building internal tools and automation in C#/.NET. See projects, skills, experience and education.',
     jobTitle: 'Software Developer',
     ogImageAlt: 'Rey – Software Developer',
   },
   nav: {
     home: 'Home',
     cv: 'Resume',
+    contact: 'Contact',
     factOfTheDay: 'Fact of the day!',
     languageToggleLabel: 'Choose language',
     languageNames: { da: 'Dansk', en: 'English' },
   },
   home: {
     aboutHeading: 'A bit about me',
-    bio: "Hi! My name is Rey and I'm a software developer with a passion for creating innovative solutions. I have experience in web development, mobile apps and cloud computing. Outside of work I love travelling, reading books and exploring new technologies.",
+    bio: 'Digitalisation consultant at Region Nordjylland (the North Denmark Region). I build internal tools and automation in C#/.NET, ASP.NET Core and SQL Server – solutions that take manual steps out of administrative workflows and connect systems through API integrations. I hold a bachelor\'s in software development and an AP degree in computer science from UCN, with an exchange semester at Cal State Fullerton. On the side I do web development in Next.js/TypeScript and add-on development in Lua.',
+  },
+  skills: {
+    heading: 'Skills',
+    groups: [
+      { label: 'Languages', items: ['C#', 'TypeScript', 'Python', 'Lua', 'SQL'] },
+      {
+        label: 'Frameworks',
+        items: ['.NET', 'ASP.NET Core', 'Next.js', 'React'],
+      },
+      {
+        label: 'Data & tools',
+        items: ['SQL Server', 'Docker', 'Git', 'CI/CD'],
+      },
+      {
+        label: 'Ways of working',
+        items: ['Agile / Scrum', 'Code review', 'Pair programming', 'TDD'],
+      },
+    ],
   },
   projects: {
     heading: 'Projects',
+    roleLabel: 'My role',
     items: {
       portfolio: {
         title: 'Portfolio Website',
         description:
-          'Personal portfolio built with Next.js, TypeScript and Tailwind CSS.',
+          'Personal, bilingual portfolio built with Next.js, TypeScript and Tailwind CSS.',
+        highlight:
+          'Danish and English versions, each with its own URL, hreflang and metadata, so both languages can be indexed by search engines.',
       },
       milos: {
         title: "Milo's Whisker Wonders",
         description:
-          'A collaborative project we made as our project for the Software Engineering class at Cal State Fullerton.',
+          'A game built in Unity as a team project for the Software Engineering course at Cal State Fullerton. Playable on itch.io.',
+        role: 'Gameplay programmer – the game mechanics in C#.',
+        highlight:
+          'Shipped as a playable, published game within one semester as a team.',
       },
       mandelbrot: {
         title: 'Mandelbrot Visualizer',
         description:
-          'A Mandelbrot visualizer built with Python for my most recent hackathon in Aalborg (Hackathon #32).',
+          'Interactive Mandelbrot explorer built in Python for Hackathon #32 in Aalborg: zoom with the mouse wheel, pan, switch palettes and save PNGs.',
+        highlight:
+          'Challenge: smooth real-time zooming. Solved with a Numba-compiled, multi-core kernel (NumPy as fallback), adaptive iteration counts and a half-resolution preview while zooming.',
       },
       wowNames: {
-        title: 'World of Warcraft NPC name generator',
+        title: 'World of Warcraft NPC name database',
         description:
-          'This small project was a script for generating random NPC names for World of Warcraft using large SQL dumps from the game.',
+          'A C# command-line tool that translates a list of English NPC names into 9 languages from large SQL dumps of two versions of the game and generates a ready-to-use Lua table.',
+        highlight:
+          'All 2,486 names in the list were matched. Normalisation and fuzzy matching catch spelling variants, and when a name exists under several IDs the one with the most translations is chosen and the case is logged to a CSV for review.',
       },
     },
   },

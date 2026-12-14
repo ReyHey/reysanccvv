@@ -1,6 +1,7 @@
 import { getDictionary } from '../../lib/dictionaries'
 import type { Locale } from '../../lib/site'
 import { Projects } from './projects'
+import { Skills } from './skills'
 import { Timeline } from './timeline'
 
 export function HomePage({ locale }: { locale: Locale }) {
@@ -15,6 +16,7 @@ export function HomePage({ locale }: { locale: Locale }) {
         <p className="mb-4">{dict.home.bio}</p>
       </section>
 
+      <Skills dict={dict} />
       <Projects dict={dict} />
       <Timeline dict={dict} />
     </div>

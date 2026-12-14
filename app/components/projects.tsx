@@ -8,6 +8,8 @@ interface Project {
   link: string;
   tech: string[];
   image: string;
+  /** Animated images (GIFs) are served as-is, without Next's optimiser. */
+  animated?: boolean;
 }
 
 const projects: Project[] = [
@@ -26,13 +28,14 @@ const projects: Project[] = [
   {
     id: 'mandelbrot',
     link: 'https://github.com/ReyHey/Hackathon-Projects/tree/main/MandelBrotVisualizer',
-    tech: ['Python', 'NJit', 'PyGame', 'NumPy'],
-    image: '/images/projects/Mandelbrot.jpg',
+    tech: ['Python', 'Numba', 'PyGame', 'NumPy'],
+    image: '/images/projects/Mandelbrot.gif',
+    animated: true,
   },
   {
     id: 'wowNames',
     link: 'https://github.com/ReyHey/NPCNamesGenerator',
-    tech: ['Python'],
+    tech: ['C#', '.NET', 'SQL', 'Lua'],
     image: '/images/projects/WoW.png',
   },
 ];
@@ -61,12 +64,22 @@ export function Projects({ dict }: { dict: Dictionary }) {
                 fill
                 className="object-cover transition-transform hover:scale-105"
                 sizes="(max-width: 768px) 100vw, 50vw"
+                unoptimized={project.animated}
                 placeholder="blur"
                 blurDataURL="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADb/2wBDABQODxIPDRQSEBIXFRQdHx4eHRoaHSUvJRwlHyUkLicnJycuMTQ0NDExNDEnJyg4PT5APT47Ozs7ODQ/REdP/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQdHx4eHRoaHSUvJRwlHyUkLicnJycuMTQ0NDExNDEnJyg4PT5APT47Ozs7ODQ/REdP/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQdHx4eHRoaHSUvJRwlHyUkLicnJycuMTQ0NDExNDEnJyg4PT5APT47Ozs7ODQ/REdP/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQdHx4eHRoaHSUvJRwlHyUkLicnJycuMTQ0NDExNDEnJyg4PT5APT47Ozs7ODQ/REdP/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQdHx4eHRoaHSUvJRwlHyUkLicnJycuMTQ0NDExNDEnJyg4PT5APT47Ozs7ODQ/REdP/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQdHx4eHRoaHSUvJRwlHyUkLicnJycuMTQ0NDExNDEnJyg4PT5APT47Ozs7ODQ/REdP/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQdHx4eHRoaHSUvJRwlHyUkLicnJycuMTQ0NDExNDEnJyg4PT5APT47Ozs7ODQ/REdP/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQdHx4eHRoaHSUvJRwlHyUkLicnJycuMTQ0NDExNDEnJyg4PT5APT47Ozs7ODQ/REdP/9k="
               />
             </div>
             <h3 className="text-lg font-medium mb-2">{text.title}</h3>
             <p className="text-neutral-400 text-sm mb-3">{text.description}</p>
+            {text.role && (
+              <p className="text-neutral-300 text-sm mb-2">
+                <span className="font-medium text-neutral-200">{dict.projects.roleLabel}:</span>{' '}
+                {text.role}
+              </p>
+            )}
+            <p className="text-neutral-300 text-sm mb-3 border-l-2 border-neutral-700 pl-3">
+              {text.highlight}
+            </p>
             <div className="flex flex-wrap gap-2">
               {project.tech.map((tech) => (
                 <span

@@ -17,6 +17,7 @@ export const ogLocale: Record<Locale, string> = {
 
 export const person = {
   name: 'Rey',
+  email: 'breyhanullah@gmail.com',
   github: 'https://github.com/ReyHey',
   linkedin: 'https://www.linkedin.com/in/behzadshirzad1/',
 }

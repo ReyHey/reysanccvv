@@ -13,6 +13,20 @@ export interface TimelineSection {
   items: TimelineItem[]
 }
 
+export interface SkillGroup {
+  label: string
+  items: string[]
+}
+
+export interface ProjectText {
+  title: string
+  description: string
+  /** One concrete result or challenge from the project. */
+  highlight: string
+  /** The author's own role, for team projects. */
+  role?: string
+}
+
 export interface Dictionary {
   meta: {
     title: string
@@ -23,6 +37,7 @@ export interface Dictionary {
   nav: {
     home: string
     cv: string
+    contact: string
     factOfTheDay: string
     languageToggleLabel: string
     languageNames: { da: string; en: string }
@@ -31,9 +46,14 @@ export interface Dictionary {
     aboutHeading: string
     bio: string
   }
+  skills: {
+    heading: string
+    groups: SkillGroup[]
+  }
   projects: {
     heading: string
-    items: Record<ProjectId, { title: string; description: string }>
+    roleLabel: string
+    items: Record<ProjectId, ProjectText>
   }
   timeline: {
     experience: TimelineSection
