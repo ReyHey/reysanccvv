@@ -33,16 +33,21 @@ export const da: Dictionary = {
       },
       {
         label: 'Data & værktøjer',
-        items: ['SQL Server', 'Docker', 'Git', 'CI/CD', 'NumPy'],
+        items: ['SQL Server', 'Docker', 'Git', 'Azure DevOps', 'NumPy'],
       },
       {
         label: 'Områder',
         items: [
-          'API-integration',
+          'API-design & -integration',
           'Procesautomatisering',
           'Systemintegration',
           'Microservices',
           'LLM-evaluering & prompt design',
+          'DevOps',
+          'CI/CD-pipelines',
+          'Softwaretest',
+          'Logging',
+          'UML',
         ],
       },
       {
@@ -148,7 +153,7 @@ export const da: Dictionary = {
           title: 'Bachelor i Softwareudvikling',
           company: 'UCN',
           location: 'Aalborg',
-          period: 'Sep. 2024 – Jun. 2026 · Afsluttet',
+          period: 'Sep. 2024 – Jan. 2026 · Afsluttet',
           description: [
             'Softwaredesign, microservices, databasearkitektur, systemintegration og agil projektledelse',
           ],

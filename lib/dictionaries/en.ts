@@ -33,16 +33,21 @@ export const en: Dictionary = {
       },
       {
         label: 'Data & tools',
-        items: ['SQL Server', 'Docker', 'Git', 'CI/CD', 'NumPy'],
+        items: ['SQL Server', 'Docker', 'Git', 'Azure DevOps', 'NumPy'],
       },
       {
         label: 'Areas',
         items: [
-          'API integration',
+          'API design & integration',
           'Process automation',
           'Systems integration',
           'Microservices',
           'LLM evaluation & prompt design',
+          'DevOps',
+          'CI/CD pipelines',
+          'Software testing',
+          'Logging',
+          'UML',
         ],
       },
       {
@@ -148,7 +153,7 @@ export const en: Dictionary = {
           title: "Bachelor's in Software Development",
           company: 'UCN',
           location: 'Aalborg',
-          period: 'Sep. 2024 – Jun. 2026 · Completed',
+          period: 'Sep. 2024 – Jan. 2026 · Completed',
           description: [
             'Software design, microservices, database architecture, systems integration and agile project management',
           ],
