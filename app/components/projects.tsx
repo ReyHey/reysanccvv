@@ -1,8 +1,10 @@
 import Image from 'next/image';
+import type { Dictionary } from '../../lib/dictionaries';
+import type { ProjectId } from '../../lib/dictionaries/types';
 
+// Titles and descriptions live in lib/dictionaries (da.ts / en.ts), keyed by id.
 interface Project {
-  title: string;
-  description: string;
+  id: ProjectId;
   link: string;
   tech: string[];
   image: string;
@@ -10,29 +12,25 @@ interface Project {
 
 const projects: Project[] = [
   {
-    title: 'Portfolio Hjemmeside',
-    description: 'Personlig portfolio bygget med Next.js, TypeScript og Tailwind CSS.',
+    id: 'portfolio',
     link: 'https://github.com/ReyHey/reysanccvv',
     tech: ['Next.js', 'TypeScript', 'Tailwind CSS'],
     image: '/images/projects/Site.PNG',
   },
   {
-    title: 'Milo\'s Whisker Wonders',
-    description: 'Samarbejdsprojekt vi lavede som vores projekt til Software Engineering-klassen på Cal State Fullerton.',
+    id: 'milos',
     link: 'https://miloswhiskerwonders.itch.io/milos-whisker-wonders',
     tech: [ 'C#', 'Unity'],
     image: '/images/projects/Milos.PNG',
   },
   {
-    title: 'Mandelbrot Visualizer',
-    description: 'En Mandelbrot-visualizer bygget med Python til mit seneste hackathon i Aalborg (Hackathon #32).',
+    id: 'mandelbrot',
     link: 'https://github.com/ReyHey/Hackathon-Projects/tree/main/MandelBrotVisualizer',
     tech: ['Python', 'NJit', 'PyGame', 'NumPy'],
     image: '/images/projects/Mandelbrot.jpg',
   },
   {
-    title: 'World of Warcraft NPC navnegenerator',
-    description: 'Dette lille projekt var et script til at generere tilfældige NPC-navne til World of Warcraft ved hjælp af store SQL dumps fra spillet.',
+    id: 'wowNames',
     link: 'https://github.com/ReyHey/NPCNamesGenerator',
     tech: ['Python'],
     image: '/images/projects/WoW.png',
@@ -41,14 +39,16 @@ const projects: Project[] = [
 
 
 
-export function Projects() {
+export function Projects({ dict }: { dict: Dictionary }) {
   return (
     <section className="mb-8">
-      <h2 className="font-semibold text-2xl mb-6 tracking-tighter">Projects</h2>
+      <h2 className="font-semibold text-2xl mb-6 tracking-tighter">{dict.projects.heading}</h2>
       <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
-        {projects.map((project, index) => (
+        {projects.map((project) => {
+          const text = dict.projects.items[project.id];
+          return (
           <a
-            key={index}
+            key={project.id}
             href={project.link}
             target="_blank"
             rel="noopener noreferrer"
@@ -57,7 +57,7 @@ export function Projects() {
             <div className="relative aspect-video w-full mb-4 overflow-hidden rounded-lg">
               <Image
                 src={project.image}
-                alt={project.title}
+                alt={text.title}
                 fill
                 className="object-cover transition-transform hover:scale-105"
                 sizes="(max-width: 768px) 100vw, 50vw"
@@ -65,8 +65,8 @@ export function Projects() {
                 blurDataURL="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADb/2wBDABQODxIPDRQSEBIXFRQdHx4eHRoaHSUvJRwlHyUkLicnJycuMTQ0NDExNDEnJyg4PT5APT47Ozs7ODQ/REdP/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQdHx4eHRoaHSUvJRwlHyUkLicnJycuMTQ0NDExNDEnJyg4PT5APT47Ozs7ODQ/REdP/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQdHx4eHRoaHSUvJRwlHyUkLicnJycuMTQ0NDExNDEnJyg4PT5APT47Ozs7ODQ/REdP/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQdHx4eHRoaHSUvJRwlHyUkLicnJycuMTQ0NDExNDEnJyg4PT5APT47Ozs7ODQ/REdP/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQdHx4eHRoaHSUvJRwlHyUkLicnJycuMTQ0NDExNDEnJyg4PT5APT47Ozs7ODQ/REdP/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQdHx4eHRoaHSUvJRwlHyUkLicnJycuMTQ0NDExNDEnJyg4PT5APT47Ozs7ODQ/REdP/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQdHx4eHRoaHSUvJRwlHyUkLicnJycuMTQ0NDExNDEnJyg4PT5APT47Ozs7ODQ/REdP/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABQODxIPDRQSEBIXFRQdHx4eHRoaHSUvJRwlHyUkLicnJycuMTQ0NDExNDEnJyg4PT5APT47Ozs7ODQ/REdP/9k="
               />
             </div>
-            <h3 className="text-lg font-medium mb-2">{project.title}</h3>
-            <p className="text-neutral-400 text-sm mb-3">{project.description}</p>
+            <h3 className="text-lg font-medium mb-2">{text.title}</h3>
+            <p className="text-neutral-400 text-sm mb-3">{text.description}</p>
             <div className="flex flex-wrap gap-2">
               {project.tech.map((tech) => (
                 <span
@@ -78,7 +78,8 @@ export function Projects() {
               ))}
             </div>
           </a>
-        ))}
+          );
+        })}
       </div>
     </section>
   );

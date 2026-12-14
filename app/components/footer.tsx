@@ -1,3 +1,5 @@
+import type { Dictionary } from '../../lib/dictionaries'
+
 function ArrowIcon() {
   return (
     <svg
@@ -15,7 +17,7 @@ function ArrowIcon() {
   )
 }
 
-export default function Footer() {
+export default function Footer({ dict }: { dict: Dictionary }) {
   return (
     <footer className="mb-16">
       <ul className="font-sm mt-8 flex flex-col space-x-0 space-y-2 text-neutral-600 md:flex-row md:space-x-4 md:space-y-0 dark:text-neutral-300">
@@ -39,7 +41,7 @@ export default function Footer() {
         </li>
       </ul>
       <p className="mt-8 text-neutral-600 dark:text-neutral-300">
-        © {new Date().getFullYear()} MIT Licensed
+        © {new Date().getFullYear()} {dict.footer.license}
       </p>
     </footer>
   )
