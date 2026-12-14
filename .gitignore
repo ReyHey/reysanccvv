@@ -28,6 +28,9 @@ yarn-error.log*
 
 # env files
 .env
+# Secrets (e.g. RESEND_API_KEY) go in .env.development.local, never .env.local,
+# which is committed.
+.env*.local
 
 # vercel
 .vercel

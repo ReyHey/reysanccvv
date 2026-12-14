@@ -38,7 +38,6 @@ export interface Dictionary {
     home: string
     cv: string
     contact: string
-    contactCopied: string
     factOfTheDay: string
     languageToggleLabel: string
     languageNames: { da: string; en: string }
@@ -59,6 +58,18 @@ export interface Dictionary {
   timeline: {
     experience: TimelineSection
     education: TimelineSection
+  }
+  contact: {
+    heading: string
+    intro: string
+    name: string
+    email: string
+    message: string
+    send: string
+    sending: string
+    sent: string
+    invalid: string
+    failed: string
   }
   footer: {
     license: string

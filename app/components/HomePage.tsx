@@ -1,5 +1,6 @@
 import { getDictionary } from '../../lib/dictionaries'
-import type { Locale } from '../../lib/site'
+import { type Locale, person } from '../../lib/site'
+import { ContactForm } from './contact-form'
 import { Projects } from './projects'
 import { Skills } from './skills'
 import { Timeline } from './timeline'
@@ -19,6 +20,7 @@ export function HomePage({ locale }: { locale: Locale }) {
       <Skills dict={dict} />
       <Projects dict={dict} />
       <Timeline dict={dict} />
+      <ContactForm dict={dict} email={person.email} />
     </div>
   )
 }
