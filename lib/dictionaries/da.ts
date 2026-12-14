@@ -4,7 +4,7 @@ export const da: Dictionary = {
   meta: {
     title: 'Rey – Softwareudvikler',
     description:
-      'Rey er softwareudvikler fra Danmark. Se projekter, erhvervserfaring og uddannelse – med erfaring i bl.a. Next.js, TypeScript, Python, C# og Lua.',
+      'Rey er en softwareudvikler fra Danmark. Se projekter, erhvervserfaring og uddannelse – med erfaring i bl.a. C#  Next.js, TypeScript, Python,og Lua.',
     jobTitle: 'Softwareudvikler',
     ogImageAlt: 'Rey – Softwareudvikler',
   },
@@ -48,11 +48,16 @@ export const da: Dictionary = {
     experience: {
       title: 'Erhvervserfaring',
       items: [
-        // ====================================================================
-        // TODO(Rey): TILFØJ DIT NYE JOB HER (og den samme post i en.ts).
-        // Kopiér formatet fra posten nedenfor, og ret også perioden på den
-        // forrige stilling, hvis "Nu" ikke længere passer.
-        // ====================================================================
+        {
+          title: 'Digitaliseringskonsulent',
+          company: 'Region Nordjylland',
+          period: 'Jan. 2026 – Nu',
+          description: [
+            'Udvikling og vedligeholdelse af interne applikationer og automatiseringsløsninger med C#, .NET, ASP.NET Core og SQL Server',
+            'Design og implementering af løsninger, der effektiviserer administrative arbejdsgange og reducerer manuelle processer',
+            'Arbejde med API-integrationer, databasesystemer og procesautomatisering for at forbedre effektiviteten på tværs af organisationen',
+          ],
+        },
         {
           title: 'Lua Udvikler',
           company: 'RestedXP',

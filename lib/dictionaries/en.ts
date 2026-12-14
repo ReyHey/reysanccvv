@@ -48,6 +48,16 @@ export const en: Dictionary = {
     experience: {
       title: 'Work experience',
       items: [
+        {
+        title: 'Digitalisation Consultant',
+        company: 'Region Nordjylland',
+        period: 'Jan. 2026 – Present',
+        description: [
+          'Developing and maintaining internal applications and automation solutions using C#, .NET, ASP.NET Core and SQL Server',
+          'Designing and implementing solutions that streamline administrative workflows and reduce manual processes',
+          'Working with API integrations, database systems and process automation to improve efficiency across the organisation',
+          ],
+        },
         // ====================================================================
         // TODO(Rey): ADD YOUR NEW JOB HERE (and the same entry in da.ts).
         // Copy the format of the entry below, and also fix the period on the
