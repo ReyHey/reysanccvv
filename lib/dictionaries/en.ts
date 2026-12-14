@@ -11,7 +11,7 @@ export const en: Dictionary = {
   nav: {
     home: 'Home',
     cv: 'Resume (Danish)',
-    contact: 'Contact',
+    contact: 'Contact me',
     factOfTheDay: 'Fact of the day!',
     languageToggleLabel: 'Choose language',
     languageNames: { da: 'Dansk', en: 'English' },
@@ -23,14 +23,27 @@ export const en: Dictionary = {
   skills: {
     heading: 'Skills',
     groups: [
-      { label: 'Languages', items: ['C#', 'TypeScript', 'Python', 'Lua', 'SQL'] },
+      {
+        label: 'Languages',
+        items: ['C#', 'TypeScript', 'JavaScript', 'Python', 'Lua', 'SQL', 'Java', 'C'],
+      },
       {
         label: 'Frameworks',
-        items: ['.NET', 'ASP.NET Core', 'Next.js', 'React'],
+        items: ['.NET', 'ASP.NET Core', 'Next.js', 'React', 'Node.js', 'Tailwind CSS', 'Unity'],
       },
       {
         label: 'Data & tools',
-        items: ['SQL Server', 'Docker', 'Git', 'CI/CD'],
+        items: ['SQL Server', 'Docker', 'Git', 'CI/CD', 'NumPy'],
+      },
+      {
+        label: 'Areas',
+        items: [
+          'API integration',
+          'Process automation',
+          'Systems integration',
+          'Microservices',
+          'LLM evaluation & prompt design',
+        ],
       },
       {
         label: 'Ways of working',
@@ -179,7 +192,7 @@ export const en: Dictionary = {
     },
   },
   contact: {
-    heading: 'Contact',
+    heading: 'Contact me',
     intro: "Send me a message here and I'll get back to you by email as soon as I can.",
     name: 'Name',
     email: 'Your email',

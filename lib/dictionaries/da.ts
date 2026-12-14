@@ -11,7 +11,7 @@ export const da: Dictionary = {
   nav: {
     home: 'Hjem',
     cv: 'CV',
-    contact: 'Kontakt',
+    contact: 'Kontakt mig',
     factOfTheDay: 'Dagens fakta!',
     languageToggleLabel: 'Vælg sprog',
     languageNames: { da: 'Dansk', en: 'English' },
@@ -23,14 +23,27 @@ export const da: Dictionary = {
   skills: {
     heading: 'Kompetencer',
     groups: [
-      { label: 'Sprog', items: ['C#', 'TypeScript', 'Python', 'Lua', 'SQL'] },
+      {
+        label: 'Sprog',
+        items: ['C#', 'TypeScript', 'JavaScript', 'Python', 'Lua', 'SQL', 'Java', 'C'],
+      },
       {
         label: 'Frameworks',
-        items: ['.NET', 'ASP.NET Core', 'Next.js', 'React'],
+        items: ['.NET', 'ASP.NET Core', 'Next.js', 'React', 'Node.js', 'Tailwind CSS', 'Unity'],
       },
       {
         label: 'Data & værktøjer',
-        items: ['SQL Server', 'Docker', 'Git', 'CI/CD'],
+        items: ['SQL Server', 'Docker', 'Git', 'CI/CD', 'NumPy'],
+      },
+      {
+        label: 'Områder',
+        items: [
+          'API-integration',
+          'Procesautomatisering',
+          'Systemintegration',
+          'Microservices',
+          'LLM-evaluering & prompt design',
+        ],
       },
       {
         label: 'Arbejdsform',
@@ -179,7 +192,7 @@ export const da: Dictionary = {
     },
   },
   contact: {
-    heading: 'Kontakt',
+    heading: 'Kontakt mig',
     intro: 'Skriv en besked her, så svarer jeg på mail hurtigst muligt.',
     name: 'Navn',
     email: 'Din mail',

@@ -14,7 +14,7 @@ export function JsonLd({ locale }: { locale: Locale }) {
         name: person.name,
         jobTitle: meta.jobTitle,
         url: siteUrl,
-        knowsAbout: skills.groups.slice(0, 3).flatMap((group) => group.items),
+        knowsAbout: skills.groups.flatMap((group) => group.items),
         sameAs: [person.github, person.linkedin],
       },
       {
