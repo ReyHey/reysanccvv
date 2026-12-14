@@ -12,6 +12,7 @@ export const en: Dictionary = {
     home: 'Home',
     cv: 'Resume',
     contact: 'Contact',
+    contactCopied: 'Email copied!',
     factOfTheDay: 'Fact of the day!',
     languageToggleLabel: 'Choose language',
     languageNames: { da: 'Dansk', en: 'English' },

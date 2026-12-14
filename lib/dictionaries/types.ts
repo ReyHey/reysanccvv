@@ -38,6 +38,7 @@ export interface Dictionary {
     home: string
     cv: string
     contact: string
+    contactCopied: string
     factOfTheDay: string
     languageToggleLabel: string
     languageNames: { da: string; en: string }

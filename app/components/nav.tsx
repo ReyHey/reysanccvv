@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { ContactLink } from './contact-link'
 import type { Dictionary } from '../../lib/dictionaries'
 import { type Locale, cvPath, localePath, locales, person } from '../../lib/site'
 
@@ -10,7 +11,6 @@ export function Navbar({ locale, dict }: { locale: Locale; dict: Dictionary }) {
     { href: person.github, name: 'GitHub', newTab: true },
     { href: person.linkedin, name: 'LinkedIn', newTab: true },
     { href: cvPath, name: dict.nav.cv, newTab: true },
-    { href: `mailto:${person.email}`, name: dict.nav.contact, newTab: false },
     {
       href: 'https://www.youtube.com/watch?v=xvFZjo5PgG0&list=RDxvFZjo5PgG0&start_radio=1&1',
       name: dict.nav.factOfTheDay,
@@ -39,6 +39,12 @@ export function Navbar({ locale, dict }: { locale: Locale; dict: Dictionary }) {
                 {name}
               </Link>
             ))}
+            <ContactLink
+              email={person.email}
+              label={dict.nav.contact}
+              copiedLabel={dict.nav.contactCopied}
+              className={baseLinkClass + ' whitespace-nowrap'}
+            />
           </div>
           {/* Language toggle. Plain <a> on purpose: each language has its own
               root layout (<html lang>), so switching is a full page load. */}
