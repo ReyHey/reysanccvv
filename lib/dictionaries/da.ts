@@ -88,7 +88,7 @@ export const da: Dictionary = {
           ],
         },
         {
-          title: 'Lua Praktikant',
+          title: 'Lua-praktikant',
           company: 'RestedXP',
           period: 'Jul. 2025 – Okt. 2025',
           description: [
@@ -97,12 +97,12 @@ export const da: Dictionary = {
           ],
         },
         {
-          title: 'Software Konsulent',
+          title: 'Softwarekonsulent',
           company: 'Outlier.ai',
           period: 'Mar. 2025 – Okt. 2025',
           description: [
             'Evaluering af generativ AI og LLM-output, kodegennemgang og medudvikling af produktionsklar kode',
-            'Bidrog til dataset- og promptdesign for at forbedre modelkvalitet',
+            'Bidrog til datasæt- og promptdesign for at forbedre modelkvalitet',
           ],
         },
         {
@@ -113,7 +113,7 @@ export const da: Dictionary = {
           description: [
             'Automatisering af forsikringsprocesser i en InsurTech-platform',
             'Udviklede og dokumenterede workflows, der reducerede manuelt arbejde',
-            'Arbejdede i et agil udviklingsteam',
+            'Arbejdede i et agilt udviklingsteam',
           ],
         },
         {
@@ -135,9 +135,9 @@ export const da: Dictionary = {
           title: 'Bachelor i Softwareudvikling',
           company: 'UCN',
           location: 'Aalborg',
-          period: 'Sep. 2024 – Jun. 2026',
+          period: 'Sep. 2024 – Jun. 2026 · Afsluttet',
           description: [
-            'Softwaredesign, mikroservices, databasearkitektur, systemintegration og agil projektledelse',
+            'Softwaredesign, microservices, databasearkitektur, systemintegration og agil projektledelse',
           ],
         },
         {

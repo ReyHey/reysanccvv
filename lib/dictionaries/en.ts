@@ -10,7 +10,7 @@ export const en: Dictionary = {
   },
   nav: {
     home: 'Home',
-    cv: 'Resume',
+    cv: 'Resume (Danish)',
     contact: 'Contact',
     factOfTheDay: 'Fact of the day!',
     languageToggleLabel: 'Choose language',
@@ -135,7 +135,7 @@ export const en: Dictionary = {
           title: "Bachelor's in Software Development",
           company: 'UCN',
           location: 'Aalborg',
-          period: 'Sep. 2024 – Jun. 2026',
+          period: 'Sep. 2024 – Jun. 2026 · Completed',
           description: [
             'Software design, microservices, database architecture, systems integration and agile project management',
           ],
