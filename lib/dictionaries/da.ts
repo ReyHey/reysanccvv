@@ -59,15 +59,6 @@ export const da: Dictionary = {
           ],
         },
         {
-          title: 'Lua Udvikler',
-          company: 'RestedXP',
-          period: 'Okt. 2025 – Nu',
-          description: [
-            'Udvikling og levering af addon-funktionalitet til World of Warcraft',
-            'Arbejder med guideoptimering, performance, UX og kvalitetssikring i et internationalt team',
-          ],
-        },
-        {
           title: 'Lua Praktikant',
           company: 'RestedXP',
           period: 'Jul. 2025 – Okt. 2025',

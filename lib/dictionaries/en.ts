@@ -58,20 +58,6 @@ export const en: Dictionary = {
           'Working with API integrations, database systems and process automation to improve efficiency across the organisation',
           ],
         },
-        // ====================================================================
-        // TODO(Rey): ADD YOUR NEW JOB HERE (and the same entry in da.ts).
-        // Copy the format of the entry below, and also fix the period on the
-        // previous position if "Present" is no longer right.
-        // ====================================================================
-        {
-          title: 'Lua Developer',
-          company: 'RestedXP',
-          period: 'Oct. 2025 – Present',
-          description: [
-            'Developing and shipping addon functionality for World of Warcraft',
-            'Working on guide optimisation, performance, UX and quality assurance in an international team',
-          ],
-        },
         {
           title: 'Lua Intern',
           company: 'RestedXP',
